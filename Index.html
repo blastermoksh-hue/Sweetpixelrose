@@ -1,0 +1,243 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You 🌹</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, #2b0a1e, #12050d);
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }.card {
+  width: min(92vw, 420px);
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(10px);
+  border-radius: 22px;
+  padding: 26px 22px 30px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.45);
+  position: relative;
+}
+
+.hearts {
+  position: absolute;
+  inset: -20px;
+  pointer-events: none;
+  overflow: hidden;
+}
+.heart {
+  position: absolute;
+  bottom: -20px;
+  font-size: 14px;
+  opacity: 0.7;
+  animation: floatUp linear infinite;
+}
+@keyframes floatUp {
+  from { transform: translateY(0) scale(0.8); opacity: 0; }
+  10% { opacity: .8; }
+  to { transform: translateY(-120vh) scale(1.2); opacity: 0; }
+}
+
+.rose-wrap {
+  display: grid;
+  place-items: center;
+  margin-top: 6px;
+  margin-bottom: 14px;
+}
+
+/* Digital Rose */
+.rose {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  animation: bloom 2.2s ease-out forwards;
+}
+@keyframes bloom { from { transform: scale(0.7); } to { transform: scale(1); } }
+
+.petal {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background: radial-gradient(circle at 30% 30%, #ff7aa8, #c20f4a 60%);
+  border-radius: 60% 40% 60% 40%;
+  transform-origin: bottom right;
+  filter: drop-shadow(0 8px 10px rgba(0,0,0,.35));
+}
+.p1 { transform: rotate(0deg) translate(20px, 10px); }
+.p2 { transform: rotate(45deg) translate(18px, 6px); }
+.p3 { transform: rotate(90deg) translate(14px, 2px); }
+.p4 { transform: rotate(135deg) translate(10px, -2px); }
+.p5 { transform: rotate(180deg) translate(6px, -6px); }
+.p6 { transform: rotate(225deg) translate(10px, -2px); }
+.p7 { transform: rotate(270deg) translate(14px, 2px); }
+.p8 { transform: rotate(315deg) translate(18px, 6px); }
+
+.center {
+  position: absolute;
+  inset: 36px;
+  background: radial-gradient(circle at 40% 40%, #ffd1e1, #ff5b8f 60%);
+  border-radius: 50%;
+}
+
+.stem {
+  width: 6px;
+  height: 90px;
+  background: linear-gradient(#2ecc71, #1e8f55);
+  border-radius: 4px;
+  margin-top: -4px;
+}
+
+h1 {
+  text-align: center;
+  font-weight: 700;
+  margin: 8px 0 6px;
+  letter-spacing: .3px;
+}
+
+.letter {
+  background: rgba(0,0,0,0.25);
+  border-radius: 16px;
+  padding: 16px 14px;
+  line-height: 1.55;
+  font-size: 15px;
+}
+
+.cta {
+  margin-top: 14px;
+  display: flex;
+  justify-content: center;
+}
+.btn {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 18px;
+  font-size: 15px;
+  background: linear-gradient(135deg, #ff5b8f, #ff8fb1);
+  color: #2b0a1e;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(255,91,143,.45);
+}
+
+footer {
+  text-align: center;
+  opacity: .7;
+  margin-top: 10px;
+  font-size: 12px;
+}
+.slides{min-height:160px}
+
+.slide{display:none} .slide.active{display:block} .nav{display:flex;justify-content:center;margin-top:10px} .overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;z-index:50} .popup{background:rgba(255,255,255,.1);backdrop-filter:blur(10px);border-radius:20px;padding:22px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.45)} .pop-actions{margin-top:12px} </style>
+
+</head>
+<body>
+  <div class="card">
+    <div class="hearts" id="hearts"></div><div class="rose-wrap">
+  <div class="rose">
+    <div class="petal p1"></div><div class="petal p2"></div>
+    <div class="petal p3"></div><div class="petal p4"></div>
+    <div class="petal p5"></div><div class="petal p6"></div>
+    <div class="petal p7"></div><div class="petal p8"></div>
+    <div class="center"></div>
+  </div>
+  <div class="stem"></div>
+</div>
+
+<h1>For Vanshika 💖</h1>
+
+<div class="letter">
+
+  <div class="slides">
+    <div class="slide active">
+      <p>Happyyy Rose Dayyy meri Sweetpixel 🌹😅😅😅</p>
+      <p>Pataa hai… rose jaisi hi hai tu 😍😍😋😋 soft‑hearted 💖<br/>Par haan, itna bhi nahi hona chahiye… duniya bohot matlabii hai.</p>
+    </div>
+    <div class="slide">
+      <p>Main bhi ab thoda change ho gaya hoon — matlab haan, keh sakte ho duniya ke liye kuch aur hoon aur tere liye kuch aur 😅😅</p>
+      <p>Doosra roop tune dekh hi rakha hai… kuch chhupa toh hai nahi 😅😅</p>
+    </div>
+    <div class="slide">
+      <p>Par naaa… itna insecure nahi hote 🥺<br/>Mera bettu hai tu 💕 aur <b>permanent</b> — for‑granted wala type nahi.</p>
+      <p>Pakka tera hi rahunga hamesha 💗<br/>Main toh hamesha tere saath hoon 😘😘 glue ki tarah 😅😅</p>
+    </div>
+  </div>  <div class="nav">
+    <button class="btn" id="nextBtn">Next ➜</button>
+  </div>
+</div><!-- Popup --><div class="overlay" id="overlay">
+  <div class="popup">
+    <h2>Vanshika 💖</h2>
+    <p>Kya tum meri <b>permanent Sweetpixel</b> banogi? 🌹</p>
+    <div class="pop-actions">
+      <button class="btn" onclick="accept()">Yes 💕</button>
+    </div>
+  </div>
+</div><div class="cta">
+  <button class="btn" onclick="celebrate()">Tap for Love ✨</button>
+</div>
+
+<footer>Made with love ♫</footer>
+
+<audio id="bgm" preload="auto">
+  <!-- Add your song file (mp3) in the same folder and rename it here -->
+  <source src="romantic-song.mp3" type="audio/mpeg" />
+</audio>
+  </div>  <script>
+  // floating hearts background
+  const hearts = document.getElementById('hearts');
+  function spawnHeart() {
+    const h = document.createElement('div');
+    h.className = 'heart';
+    h.textContent = Math.random()>.5?'❤':'💖';
+    h.style.left = Math.random()*100 + '%';
+    h.style.animationDuration = (4 + Math.random()*4) + 's';
+    h.style.fontSize = (12 + Math.random()*16) + 'px';
+    hearts.appendChild(h);
+    setTimeout(() => h.remove(), 8000);
+  }
+  setInterval(spawnHeart, 500);
+
+  // slides
+    const bgm = document.getElementById('bgm');
+  let musicStarted = false;
+
+  const slides = document.querySelectorAll('.slide');
+  const nextBtn = document.getElementById('nextBtn');
+  let idx = 0;
+  if(nextBtn){
+    nextBtn.addEventListener('click', ()=>{
+            if(!musicStarted && bgm){ bgm.volume = 0.6; bgm.play().catch(()=>{}); musicStarted = true; }
+      slides[idx].classList.remove('active');
+      idx++;
+      if(idx < slides.length){
+        slides[idx].classList.add('active');
+        if(idx === slides.length-1) nextBtn.textContent = 'Finish ❤';
+      } else {
+        document.getElementById('overlay').style.display='flex';
+      }
+    });
+  }
+
+  // confetti hearts on Yes
+  function accept(){
+    const burst = 60;
+    for(let i=0;i<burst;i++){
+      setTimeout(()=>{
+        const h = document.createElement('div');
+        h.className='heart';
+        h.textContent = Math.random()>.5?'💖':'✨';
+        h.style.left = (45 + Math.random()*10) + '%';
+        h.style.animationDuration = (2 + Math.random()*2) + 's';
+        h.style.fontSize = (16 + Math.random()*20) + 'px';
+        hearts.appendChild(h);
+        setTimeout(()=>h.remove(),4000);
+      }, i*20);
+    }
+    document.querySelector('.popup p').innerHTML = 'Yay! 💕<br/>You just made my heart the happiest 🌹';
+  }
+</script></body>
+</html>
